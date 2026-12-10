@@ -1,7 +1,4 @@
-# 供應商基本資料表（廠商填寫頁）
+# 已搬移
 
-股感集團（股感 / 房感 / 安錢感）供應商基本資料表的線上填寫頁。
-
-- 廠商在瀏覽器開啟網址即可填寫，完成後下載 PDF 回傳承辦窗口。
-- 所有填寫內容只在廠商自己的瀏覽器中處理，不會上傳到此網站或任何伺服器。
-- 本程式庫只放表單頁面，不含任何供應商資料。
+供應商基本資料表已搬到 https://github.com/stockfeelapp-creator/vendor-form ，
+網址：https://stockfeelapp-creator.github.io/vendor-form/
